@@ -1,0 +1,13 @@
+# Large data and model files
+*.csv
+*.pkl
+*.zip
+*.h5
+*.joblib
+*.pth
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+.DS_Store
